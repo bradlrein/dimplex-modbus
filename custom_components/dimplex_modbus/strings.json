@@ -1,0 +1,460 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dimplex Modbus",
+        "data": {
+          "host": "IP address or hostname",
+          "port": "Modbus TCP port",
+          "device_id": "Modbus device ID",
+          "smart_grid_enabled": "Smart Grid enabled"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the heat pump",
+      "invalid_config": "Invalid connection settings",
+      "unsupported_firmware": "Unsupported firmware version",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "entity": {
+    "select": {
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "summer": "Summer",
+          "winter": "Winter",
+          "vacation": "Vacation",
+          "party": "Party",
+          "second_heat_source": "Second heat source",
+          "cooling": "Cooling"
+        }
+      },
+      "smart_grid_mode": {
+        "name": "Smart Grid",
+        "state": {
+          "normal": "Normal",
+          "boost": "Boost",
+          "reduced": "Reduced"
+        }
+      }
+    },
+    "sensor": {
+      "outdoor": {
+        "name": "Outdoor temperature"
+      },
+      "supply_flow": {
+        "name": "Flow temperature"
+      },
+      "return_flow": {
+        "name": "Return temperature"
+      },
+      "hot_water": {
+        "name": "Hot water temperature"
+      },
+      "source_inlet": {
+        "name": "Heat source inlet temperature"
+      },
+      "source_outlet": {
+        "name": "Heat source outlet temperature"
+      },
+      "heating_circuit_2": {
+        "name": "Heating circuit 2 temperature"
+      },
+      "return_target": {
+        "name": "Heating circuit 1 active setpoint"
+      },
+      "hc2_target": {
+        "name": "Heating circuit 2 active setpoint"
+      },
+      "hot_water_target": {
+        "name": "Hot water active setpoint"
+      },
+      "delta_temperature": {
+        "name": "Temperature difference"
+      },
+      "hours_compressor": {
+        "name": "Compressor operating hours"
+      },
+      "hours_fan": {
+        "name": "Primary pump / fan operating hours"
+      },
+      "hours_additional_pump": {
+        "name": "Additional pump operating hours"
+      },
+      "hours_auxiliary_heater": {
+        "name": "Auxiliary heater operating hours"
+      },
+      "hours_hot_water_pump": {
+        "name": "Hot water pump operating hours"
+      },
+      "hours_flange_heater": {
+        "name": "Immersion heater operating hours"
+      },
+      "heating_energy": {
+        "name": "Heating thermal energy"
+      },
+      "hot_water_energy": {
+        "name": "Hot water thermal energy"
+      },
+      "pool_energy": {
+        "name": "Pool thermal energy"
+      },
+      "total_energy": {
+        "name": "Total thermal energy"
+      },
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "summer": "Summer",
+          "winter": "Winter",
+          "vacation": "Vacation",
+          "party": "Party",
+          "second_heat_source": "Second heat source",
+          "cooling": "Cooling",
+          "unknown_code": "Unknown code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus code"
+          }
+        }
+      },
+      "operating_state": {
+        "name": "Operating state",
+        "state": {
+          "code_0": "Off",
+          "code_1": "Off",
+          "code_2": "Heating",
+          "code_3": "Swimming pool",
+          "code_4": "Hot water",
+          "code_5": "Cooling",
+          "code_10": "Defrosting",
+          "code_11": "Flow monitoring",
+          "code_24": "Operating mode change delay",
+          "code_30": "Lockout (see lockout code)",
+          "unknown_code": "Unknown code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus code"
+          }
+        }
+      },
+      "lock": {
+        "name": "Lockout message",
+        "state": {
+          "code_0": "No lockout",
+          "code_2": "Volume flow",
+          "code_5": "Function check",
+          "code_6": "HT operating limit",
+          "code_7": "System check",
+          "code_8": "Cooling changeover delay",
+          "code_9": "Pump pre-run",
+          "code_10": "Minimum off time",
+          "code_11": "Grid load",
+          "code_12": "Switching cycle lockout",
+          "code_13": "Hot water reheating",
+          "code_14": "Renewable heat source",
+          "code_15": "Utility lockout",
+          "code_16": "Soft starter",
+          "code_17": "Flow",
+          "code_18": "Heat pump operating limit",
+          "code_19": "High pressure",
+          "code_20": "Low pressure",
+          "code_21": "Heat source operating limit",
+          "code_23": "System limit",
+          "code_24": "Primary circuit load",
+          "code_25": "External lockout",
+          "code_29": "Inverter",
+          "code_31": "Warming up",
+          "code_33": "EvD initialization",
+          "code_34": "Second heat generator enabled",
+          "code_35": "Fault (see fault code)",
+          "unknown_code": "Unknown code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus code"
+          }
+        }
+      },
+      "fault": {
+        "name": "Fault message",
+        "state": {
+          "code_0": "No fault",
+          "code_1": "N17.1 fault",
+          "code_2": "N17.2 fault",
+          "code_3": "N17.3 fault",
+          "code_4": "N17.4 fault",
+          "code_6": "Electronic expansion valve",
+          "code_10": "WPIO",
+          "code_12": "Inverter",
+          "code_13": "WQIF",
+          "code_15": "Sensor fault",
+          "code_16": "Brine low pressure",
+          "code_19": "!Primary circuit",
+          "code_20": "!Defrosting",
+          "code_21": "!Brine low pressure",
+          "code_22": "!Hot water",
+          "code_23": "!Compressor load",
+          "code_24": "!Coding",
+          "code_25": "!Low pressure",
+          "code_26": "!Frost protection",
+          "code_28": "!High pressure",
+          "code_29": "!Temperature difference",
+          "code_30": "!Discharge gas thermostat",
+          "code_31": "!Flow",
+          "code_32": "!Warming up",
+          "unknown_code": "Unknown code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus code"
+          }
+        }
+      },
+      "sensor_fault": {
+        "name": "Sensor fault",
+        "state": {
+          "code_0": "No sensor fault",
+          "code_1": "Outdoor sensor (R1)",
+          "code_2": "Return sensor (R2)",
+          "code_3": "Hot water sensor (R3)",
+          "code_4": "Coding (R7)",
+          "code_5": "Flow sensor (R9)",
+          "code_6": "Heating circuit 2 sensor (R5)",
+          "code_7": "Heating circuit 3 sensor (R13)",
+          "code_8": "Renewable heat sensor (R13)",
+          "code_9": "Room sensor 1",
+          "code_10": "Room sensor 2",
+          "code_11": "Heat source outlet sensor (R6)",
+          "code_12": "Heat source inlet sensor (R24)*",
+          "code_14": "Collector sensor (R23)",
+          "code_15": "Low pressure sensor (R25)",
+          "code_16": "High pressure sensor (R26)",
+          "code_17": "Room humidity 1",
+          "code_18": "Room humidity 2",
+          "code_19": "Cooling frost protection sensor",
+          "code_20": "Discharge gas",
+          "code_21": "Return sensor (R2.1)",
+          "code_22": "Swimming pool sensor (R20)",
+          "code_23": "Passive cooling flow sensor (R11)",
+          "code_24": "Passive cooling return sensor (R4)",
+          "code_26": "Solar storage sensor (R22)",
+          "code_28": "Heating demand sensor (R2.2)",
+          "code_29": "RTM Econ",
+          "code_30": "Cooling demand sensor (R39)",
+          "unknown_code": "Unknown code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus code"
+          }
+        }
+      },
+      "status_code": {
+        "name": "Operating state code"
+      },
+      "lock_code": {
+        "name": "Lockout code"
+      },
+      "fault_code": {
+        "name": "Fault code"
+      },
+      "sensor_fault_code": {
+        "name": "Sensor fault code"
+      },
+      "hc1_curve_endpoint": {
+        "name": "Heating circuit 1 curve endpoint"
+      },
+      "hc1_fixed_target": {
+        "name": "Heating circuit 1 fixed setpoint"
+      },
+      "hc2_curve_endpoint": {
+        "name": "Heating circuit 2 curve endpoint"
+      },
+      "hc2_fixed_target": {
+        "name": "Heating circuit 2 fixed setpoint"
+      },
+      "hc2_max_temperature": {
+        "name": "Heating circuit 2 maximum temperature"
+      },
+      "hc2_mixer_runtime": {
+        "name": "Heating circuit 2 mixer runtime"
+      },
+      "selected_circuit": {
+        "name": "Selected heating circuit"
+      },
+      "hot_water_min": {
+        "name": "Hot water minimum temperature"
+      },
+      "hot_water_max": {
+        "name": "Hot water maximum temperature"
+      },
+      "smart_grid_mode": {
+        "name": "Smart Grid",
+        "state": {
+          "normal": "Normal",
+          "boost": "Boost",
+          "reduced": "Reduced",
+          "electric_boost": "Dark green - electric boost"
+        }
+      },
+      "communication_status": {
+        "name": "Communication status",
+        "state": {
+          "online": "Connected",
+          "offline": "Communication error"
+        }
+      },
+      "firmware_version": {
+        "name": "Firmware version"
+      },
+      "poll_duration": {
+        "name": "Last successful polling duration"
+      },
+      "poll_duration_average": {
+        "name": "Average polling duration"
+      },
+      "poll_duration_min": {
+        "name": "Minimum polling duration"
+      },
+      "poll_duration_max": {
+        "name": "Maximum polling duration"
+      },
+      "poll_successful": {
+        "name": "Successful polling cycles"
+      },
+      "poll_failed": {
+        "name": "Failed polling cycles"
+      },
+      "poll_success_rate": {
+        "name": "Polling success rate"
+      },
+      "poll_consecutive_failures": {
+        "name": "Consecutive polling failures"
+      },
+      "poll_last_success": {
+        "name": "Last successful poll"
+      },
+      "poll_last_error": {
+        "name": "Last error type"
+      }
+    },
+    "binary_sensor": {
+      "compressor": {
+        "name": "Compressor"
+      },
+      "fan": {
+        "name": "Fan"
+      },
+      "auxiliary_heater": {
+        "name": "Auxiliary heater"
+      },
+      "hot_water_pump": {
+        "name": "Hot water pump M18"
+      },
+      "additional_pump": {
+        "name": "Additional circulation pump M16"
+      },
+      "flange_heater": {
+        "name": "Immersion heater"
+      },
+      "heating_pump": {
+        "name": "Heating circuit pump M15"
+      },
+      "mixer_open": {
+        "name": "Mixer M22 OPEN"
+      },
+      "mixer_close": {
+        "name": "Mixer M22 CLOSE"
+      },
+      "collective_fault": {
+        "name": "Common fault"
+      },
+      "utility_lock": {
+        "name": "Utility lockout"
+      },
+      "external_lock": {
+        "name": "External lockout"
+      },
+      "smart_grid_input_1": {
+        "name": "Smart Grid input 1"
+      },
+      "smart_grid_input_2": {
+        "name": "Smart Grid input 2"
+      },
+      "hot_water_thermostat": {
+        "name": "Hot water thermostat"
+      },
+      "pool_thermostat": {
+        "name": "Pool thermostat"
+      }
+    },
+    "number": {
+      "setting_hot_water_target": {
+        "name": "Hot water setpoint"
+      },
+      "setting_hot_water_hysteresis": {
+        "name": "Hot water hysteresis"
+      },
+      "party_hours": {
+        "name": "Party hours"
+      },
+      "vacation_days": {
+        "name": "Vacation days"
+      },
+      "hc1_parallel_shift": {
+        "name": "Heating circuit 1 parallel shift"
+      },
+      "hc2_parallel_shift": {
+        "name": "Heating circuit 2 parallel shift"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dimplex settings",
+        "description": "Configure heat pump functions",
+        "data": {
+          "smart_grid_enabled": "Smart Grid enabled",
+          "scan_interval": "Polling interval (s)",
+          "timeout": "Modbus timeout (s)",
+          "message_spacing_ms": "Message spacing (ms)",
+          "has_hc2": "Heating circuit 2 installed",
+          "has_hot_water": "Domestic hot water installed",
+          "has_pool": "Swimming pool heating installed",
+          "has_auxiliary_heater": "Auxiliary heater installed",
+          "has_flange_heater": "Hot water immersion heater installed"
+        },
+        "data_description": {
+          "smart_grid_enabled": "Enable only if inputs ID1 and ID2 are configured for Smart Grid on the heat pump controller.",
+          "scan_interval": "Time between complete polling cycles (5-300 seconds).",
+          "timeout": "Maximum response waiting time per Modbus request (1-60 seconds).",
+          "message_spacing_ms": "Delay between individual Modbus requests (0-1000 milliseconds).",
+          "has_hc2": "Provide entities for the second heating circuit and its mixer.",
+          "has_hot_water": "Provide domestic hot water entities.",
+          "has_pool": "Provide swimming pool heating entities.",
+          "has_auxiliary_heater": "Provide auxiliary heater entities.",
+          "has_flange_heater": "Provide electric hot water immersion heater entities."
+        }
+      }
+    },
+    "error": {
+      "invalid_scan_interval": "Polling interval must be between 5 and 300 seconds.",
+      "invalid_timeout": "Timeout must be between 1 and 60 seconds.",
+      "invalid_message_spacing": "Message spacing must be between 0 and 1000 milliseconds."
+    }
+  },
+  "device": {
+    "heat_pump": {
+      "name": "Dimplex heat pump"
+    }
+  }
+}

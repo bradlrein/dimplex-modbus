@@ -1,0 +1,460 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dimplex Modbus",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "port": "Modbus TCP-Port",
+          "device_id": "Modbus-Geräte-ID",
+          "smart_grid_enabled": "Smart Grid aktiviert"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zur Wärmepumpe fehlgeschlagen",
+      "invalid_config": "Ungültige Verbindungseinstellungen",
+      "unsupported_firmware": "Nicht unterstützte Firmwareversion",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "abort": {
+      "already_configured": "Gerät ist bereits eingerichtet"
+    }
+  },
+  "entity": {
+    "select": {
+      "operating_mode": {
+        "name": "Betriebsmodus",
+        "state": {
+          "summer": "Sommer",
+          "winter": "Winter",
+          "vacation": "Urlaub",
+          "party": "Party",
+          "second_heat_source": "2. Wärmeerzeuger",
+          "cooling": "Kühlen"
+        }
+      },
+      "smart_grid_mode": {
+        "name": "Smart Grid",
+        "state": {
+          "normal": "Gelb - Normalbetrieb",
+          "boost": "Grün - Anhebung",
+          "reduced": "Rot - Absenkung"
+        }
+      }
+    },
+    "sensor": {
+      "outdoor": {
+        "name": "Außentemperatur"
+      },
+      "supply_flow": {
+        "name": "Vorlauftemperatur"
+      },
+      "return_flow": {
+        "name": "Rücklauftemperatur"
+      },
+      "hot_water": {
+        "name": "Warmwassertemperatur"
+      },
+      "source_inlet": {
+        "name": "Wärmequelle Eintritt"
+      },
+      "source_outlet": {
+        "name": "Wärmequelle Austritt"
+      },
+      "heating_circuit_2": {
+        "name": "Heizkreis 2 Temperatur"
+      },
+      "return_target": {
+        "name": "Heizkreis 1 aktiver Sollwert"
+      },
+      "hc2_target": {
+        "name": "Heizkreis 2 aktiver Sollwert"
+      },
+      "hot_water_target": {
+        "name": "Warmwasser aktiver Sollwert"
+      },
+      "delta_temperature": {
+        "name": "Temperaturspreizung"
+      },
+      "hours_compressor": {
+        "name": "Betriebsstunden Verdichter"
+      },
+      "hours_fan": {
+        "name": "Betriebsstunden Primärpumpe Ventilator"
+      },
+      "hours_additional_pump": {
+        "name": "Betriebsstunden Zusatzpumpe"
+      },
+      "hours_auxiliary_heater": {
+        "name": "Betriebsstunden Zusatzheizung"
+      },
+      "hours_hot_water_pump": {
+        "name": "Betriebsstunden Warmwasserpumpe"
+      },
+      "hours_flange_heater": {
+        "name": "Betriebsstunden Flanschheizung"
+      },
+      "heating_energy": {
+        "name": "Wärmemenge Heizen"
+      },
+      "hot_water_energy": {
+        "name": "Wärmemenge Warmwasser"
+      },
+      "pool_energy": {
+        "name": "Wärmemenge Schwimmbad"
+      },
+      "total_energy": {
+        "name": "Wärmemenge gesamt"
+      },
+      "operating_mode": {
+        "name": "Betriebsmodus",
+        "state": {
+          "summer": "Sommer",
+          "winter": "Winter",
+          "vacation": "Urlaub",
+          "party": "Party",
+          "second_heat_source": "2. Wärmeerzeuger",
+          "cooling": "Kühlen",
+          "unknown_code": "Unbekannter Code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus-Code"
+          }
+        }
+      },
+      "operating_state": {
+        "name": "Betriebszustand",
+        "state": {
+          "code_0": "Aus",
+          "code_1": "Aus",
+          "code_2": "Heizen",
+          "code_3": "Schwimmbad",
+          "code_4": "Warmwasser",
+          "code_5": "Kühlen",
+          "code_10": "Abtauen",
+          "code_11": "Durchflussüberwachung",
+          "code_24": "Verzögerung Betriebsmodusumschaltung",
+          "code_30": "Sperre (siehe Wert für Sperren L-Software)",
+          "unknown_code": "Unbekannter Code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus-Code"
+          }
+        }
+      },
+      "lock": {
+        "name": "Sperrmeldung",
+        "state": {
+          "code_0": "Keine Sperre",
+          "code_2": "Volumenstrom",
+          "code_5": "Funktionskontrolle",
+          "code_6": "Einsatzgrenze HT",
+          "code_7": "Systemkontrolle",
+          "code_8": "Verzögerung Umschaltung Kühlen",
+          "code_9": "Pumpenvorlauf",
+          "code_10": "Mindeststandzeit",
+          "code_11": "Netzbelastung",
+          "code_12": "Schaltspielsperre",
+          "code_13": "Warmwasser Nacherwärmung",
+          "code_14": "Regenerativ",
+          "code_15": "EVU-Sperre",
+          "code_16": "Sanftanlasser",
+          "code_17": "Durchfluss",
+          "code_18": "Einsatzgrenze Wärmepumpe",
+          "code_19": "Hochdruck",
+          "code_20": "Niederdruck",
+          "code_21": "Einsatzgrenze Wärmequelle",
+          "code_23": "System Grenze",
+          "code_24": "Last Primärkreis",
+          "code_25": "Sperre Extern",
+          "code_29": "Inverter",
+          "code_31": "Aufwärmen",
+          "code_33": "EvD Initialisierung",
+          "code_34": "2.Wärmeerzeuger freigegeben",
+          "code_35": "Störung (siehe Wert für Störmeldungen)",
+          "unknown_code": "Unbekannter Code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus-Code"
+          }
+        }
+      },
+      "fault": {
+        "name": "Störmeldung",
+        "state": {
+          "code_0": "kein Fehler",
+          "code_1": "Fehler N17.1",
+          "code_2": "Fehler N17.2",
+          "code_3": "Fehler N17.3",
+          "code_4": "Fehler N17.4",
+          "code_6": "Elektronisches Ex.Ventil",
+          "code_10": "WPIO",
+          "code_12": "Inverter",
+          "code_13": "WQIF",
+          "code_15": "Sensorfehler",
+          "code_16": "Niederdruck Sole",
+          "code_19": "!Primärkreis",
+          "code_20": "!Abtauen",
+          "code_21": "!Niederdruck Sole",
+          "code_22": "!Warmwasser",
+          "code_23": "!Last Verdichter",
+          "code_24": "!Codierung",
+          "code_25": "!Niederdruck",
+          "code_26": "!Frostschutz",
+          "code_28": "!Hochdruck",
+          "code_29": "!Temperatur Differenz",
+          "code_30": "!Heisgasthermostat",
+          "code_31": "!Durchfluss",
+          "code_32": "!Aufwärmen",
+          "unknown_code": "Unbekannter Code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus-Code"
+          }
+        }
+      },
+      "sensor_fault": {
+        "name": "Sensorfehler",
+        "state": {
+          "code_0": "Kein Sensorfehler",
+          "code_1": "Außenfühler (R1)",
+          "code_2": "Rücklauffühler (R2)",
+          "code_3": "Warmwasserfühler (R3)",
+          "code_4": "Codierung (R7)",
+          "code_5": "Vorlauffühler (R9)",
+          "code_6": "2.Heizkreisfühler (R5)",
+          "code_7": "3.Heizkreisfühler (R13)",
+          "code_8": "Regenerativfühler (R13)",
+          "code_9": "Raumfühler 1",
+          "code_10": "Raumfühler 2",
+          "code_11": "Fühler Wärmequellenaustritt (R6)",
+          "code_12": "Fühler Wärmequelleneintritt (R24)*",
+          "code_14": "Kollektorfühler (R23)",
+          "code_15": "Niederdrucksensor (R25)",
+          "code_16": "Hochdrucksensor (R26)",
+          "code_17": "Raumfeuchte 1",
+          "code_18": "Raumfeuchte 2",
+          "code_19": "Fühler Frostschutz-Kälte",
+          "code_20": "Heißgas",
+          "code_21": "Rücklauffühler (R2.1)",
+          "code_22": "Schwimmbadfühler (R20)",
+          "code_23": "Vorlauffühler Kühlen Passiv (R11)",
+          "code_24": "Rücklauffühler Kühlen Passiv (R4)",
+          "code_26": "Fühler Solarspeicher (R22)",
+          "code_28": "Anforderungsfühler Heizen (R2.2)",
+          "code_29": "RTM Econ",
+          "code_30": "Anforderungsfühler Kühlen (R39)",
+          "unknown_code": "Unbekannter Code"
+        },
+        "state_attributes": {
+          "raw_code": {
+            "name": "Modbus-Code"
+          }
+        }
+      },
+      "status_code": {
+        "name": "Betriebszustand Code"
+      },
+      "lock_code": {
+        "name": "Sperre Code"
+      },
+      "fault_code": {
+        "name": "Störung Code"
+      },
+      "sensor_fault_code": {
+        "name": "Sensorfehler Code"
+      },
+      "hc1_curve_endpoint": {
+        "name": "Heizkreis 1 Heizkurvenendpunkt"
+      },
+      "hc1_fixed_target": {
+        "name": "Heizkreis 1 Festwert"
+      },
+      "hc2_curve_endpoint": {
+        "name": "Heizkreis 2 Heizkurvenendpunkt"
+      },
+      "hc2_fixed_target": {
+        "name": "Heizkreis 2 Festwert"
+      },
+      "hc2_max_temperature": {
+        "name": "Heizkreis 2 Maximaltemperatur"
+      },
+      "hc2_mixer_runtime": {
+        "name": "Heizkreis 2 Mischerlaufzeit"
+      },
+      "selected_circuit": {
+        "name": "Heizkreisauswahl"
+      },
+      "hot_water_min": {
+        "name": "Warmwasser Minimaltemperatur"
+      },
+      "hot_water_max": {
+        "name": "Warmwasser Maximaltemperatur"
+      },
+      "smart_grid_mode": {
+        "name": "Smart Grid",
+        "state": {
+          "normal": "Gelb - Normalbetrieb",
+          "boost": "Grün - Anhebung",
+          "reduced": "Rot - Absenkung",
+          "electric_boost": "Dunkelgrün - elektrische Anhebung"
+        }
+      },
+      "communication_status": {
+        "name": "Kommunikationsstatus",
+        "state": {
+          "online": "Verbunden",
+          "offline": "Kommunikationsfehler"
+        }
+      },
+      "firmware_version": {
+        "name": "Firmwareversion"
+      },
+      "poll_duration": {
+        "name": "Letzte erfolgreiche Abfragedauer"
+      },
+      "poll_duration_average": {
+        "name": "Durchschnittliche Abfragedauer"
+      },
+      "poll_duration_min": {
+        "name": "Minimale Abfragedauer"
+      },
+      "poll_duration_max": {
+        "name": "Maximale Abfragedauer"
+      },
+      "poll_successful": {
+        "name": "Erfolgreiche Abfragezyklen"
+      },
+      "poll_failed": {
+        "name": "Fehlgeschlagene Abfragezyklen"
+      },
+      "poll_success_rate": {
+        "name": "Abfrageerfolgsquote"
+      },
+      "poll_consecutive_failures": {
+        "name": "Aufeinanderfolgende Abfragefehler"
+      },
+      "poll_last_success": {
+        "name": "Letzte erfolgreiche Abfrage"
+      },
+      "poll_last_error": {
+        "name": "Letzter Fehlertyp"
+      }
+    },
+    "binary_sensor": {
+      "compressor": {
+        "name": "Verdichter"
+      },
+      "fan": {
+        "name": "Ventilator"
+      },
+      "auxiliary_heater": {
+        "name": "Zusatzheizung"
+      },
+      "hot_water_pump": {
+        "name": "Warmwasserpumpe M18"
+      },
+      "additional_pump": {
+        "name": "Zusatzumwälzpumpe M16"
+      },
+      "flange_heater": {
+        "name": "Flanschheizung"
+      },
+      "heating_pump": {
+        "name": "Heizkreispumpe M15"
+      },
+      "mixer_open": {
+        "name": "Mischer M22 AUF"
+      },
+      "mixer_close": {
+        "name": "Mischer M22 ZU"
+      },
+      "collective_fault": {
+        "name": "Sammelstörung"
+      },
+      "utility_lock": {
+        "name": "EVU-Sperre"
+      },
+      "external_lock": {
+        "name": "Externe Sperre"
+      },
+      "smart_grid_input_1": {
+        "name": "Smart Grid Eingang 1"
+      },
+      "smart_grid_input_2": {
+        "name": "Smart Grid Eingang 2"
+      },
+      "hot_water_thermostat": {
+        "name": "Warmwasserthermostat"
+      },
+      "pool_thermostat": {
+        "name": "Schwimmbadthermostat"
+      }
+    },
+    "number": {
+      "setting_hot_water_target": {
+        "name": "Warmwasser Solltemperatur"
+      },
+      "setting_hot_water_hysteresis": {
+        "name": "Warmwasser Hysterese"
+      },
+      "party_hours": {
+        "name": "Partystunden"
+      },
+      "vacation_days": {
+        "name": "Urlaubstage"
+      },
+      "hc1_parallel_shift": {
+        "name": "Heizkreis 1 Parallelverschiebung"
+      },
+      "hc2_parallel_shift": {
+        "name": "Heizkreis 2 Parallelverschiebung"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dimplex Einstellungen",
+        "description": "Konfiguration der Wärmepumpenfunktionen",
+        "data": {
+          "smart_grid_enabled": "Smart Grid aktiviert",
+          "scan_interval": "Abfrageintervall (s)",
+          "timeout": "Modbus-Timeout (s)",
+          "message_spacing_ms": "Telegrammpause (ms)",
+          "has_hc2": "Heizkreis 2 vorhanden",
+          "has_hot_water": "Warmwasserbereitung vorhanden",
+          "has_pool": "Schwimmbadbereitung vorhanden",
+          "has_auxiliary_heater": "Zweiter Wärmeerzeuger vorhanden",
+          "has_flange_heater": "Warmwasser-Flanschheizung vorhanden"
+        },
+        "data_description": {
+          "smart_grid_enabled": "Nur aktivieren, wenn die Flexeingänge ID1 und ID2 am Wärmepumpenmanager für Smart Grid konfiguriert sind.",
+          "scan_interval": "Zeit zwischen vollständigen Abfragezyklen (5-300 Sekunden).",
+          "timeout": "Maximale Antwortwartezeit pro Modbus-Anfrage (1-60 Sekunden).",
+          "message_spacing_ms": "Pause zwischen einzelnen Modbus-Anfragen (0-1000 Millisekunden).",
+          "has_hc2": "Entitäten für den zweiten Heizkreis und dessen Mischer bereitstellen.",
+          "has_hot_water": "Entitäten für die Warmwasserbereitung bereitstellen.",
+          "has_pool": "Entitäten für die Schwimmbadbereitung bereitstellen.",
+          "has_auxiliary_heater": "Entitäten für den zweiten Wärmeerzeuger bereitstellen.",
+          "has_flange_heater": "Entitäten für die elektrische Warmwasser-Flanschheizung bereitstellen."
+        }
+      }
+    },
+    "error": {
+      "invalid_scan_interval": "Abfrageintervall muss zwischen 5 und 300 Sekunden liegen.",
+      "invalid_timeout": "Timeout muss zwischen 1 und 60 Sekunden liegen.",
+      "invalid_message_spacing": "Telegrammpause muss zwischen 0 und 1000 Millisekunden liegen."
+    }
+  },
+  "device": {
+    "heat_pump": {
+      "name": "Dimplex Wärmepumpe"
+    }
+  }
+}

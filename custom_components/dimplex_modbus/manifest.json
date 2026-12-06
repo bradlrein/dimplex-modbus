@@ -1,0 +1,23 @@
+{
+  "domain": "dimplex_modbus",
+  "name": "Dimplex Modbus",
+  "version": "1.0.0",
+  "codeowners": [
+    "@bradlrein"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/bradlrein/dimplex-modbus",
+  "issue_tracker": "https://github.com/bradlrein/dimplex-modbus/issues",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [
+    "modbus-connection[tmodbus]==4.12.8",
+    "tmodbus==1.1.0"
+  ],
+  "categories": [
+    "climate.heat_pumps_air_conditioning"
+  ],
+  "connectivity": [
+    "modbus"
+  ]
+}
