@@ -2,7 +2,9 @@
 
 # Dimplex Modbus
 
-Unabhängige Community-Integration für Dimplex-Wärmepumpen mit Modbus-Schnittstelle. Version 1.0.0. [English](README.md).
+[![Open in Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=bradlrein&repository=dimplex-modbus&category=integration)
+
+Unabhängige Community-Integration für Dimplex-Wärmepumpen mit Modbus-Schnittstelle. Version 1.0.1. [English](README.md).
 
 ## Kompatibilität
 

@@ -2,7 +2,9 @@
 
 # Dimplex Modbus
 
-Independent local Home Assistant integration for Dimplex heat pumps with a Modbus interface. Version 1.0.0. [Deutsch](README.de.md).
+[![Open in Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=bradlrein&repository=dimplex-modbus&category=integration)
+
+Independent local Home Assistant integration for Dimplex heat pumps with a Modbus interface. Version 1.0.1. [Deutsch](README.de.md).
 
 ## Compatibility
 

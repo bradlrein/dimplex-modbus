@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+- Added direct Marketplace installation link.
+- Prepared release for public catalog inclusion.
+- No functional changes.
+
 ## 1.0.0
 - Added release metadata, German documentation and CI workflows.
 - Verify firmware at setup and immediately before write operations.
