@@ -4,7 +4,7 @@
 
 [![Open in Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=bradlrein&repository=dimplex-modbus&category=integration)
 
-Unabhängige Community-Integration für Dimplex-Wärmepumpen mit Modbus-Schnittstelle. Version 1.0.1. [English](README.md).
+Unabhängige Community-Integration für Dimplex-Wärmepumpen mit Modbus-Schnittstelle. Version 1.1.0. [English](README.md).
 
 ## Kompatibilität
 
@@ -19,6 +19,24 @@ Das Gateway muss Modbus TCP auf Modbus RTU umsetzen (kein transparenter serielle
 - Warmwassereinstellungen, Heizkurvenverschiebung, Betriebsmodus und optional Smart Grid.
 - Konfigurierbare Kommunikationsparameter und Entitäten abhängig von der Anlagenkonfiguration.
 - Deutsche und englische Übersetzungen, Kommunikationsstatistik und herunterladbare Diagnosedaten.
+
+## Native Zeitprogramme (seit 1.1.0)
+
+In den Integrationsoptionen **Native Zeitprogramme** aktivieren, um die im WPM gespeicherten Zeitschaltuhren bereitzustellen. Die Funktion ist standardmäßig deaktiviert, auch bei bestehenden Installationen. Die Zeitprogramme laufen unabhängig von Home Assistant direkt im Wärmepumpenmanager weiter.
+
+| Zeitprogramm | Einstellmöglichkeiten |
+| --- | --- |
+| Heizkreis 1 Absenkung und Anhebung | Zwei Zeitfenster, Wochentagszuordnung, 0–19 K |
+| Heizkreis 2 Absenkung und Anhebung | Wie HK1, sofern HK2 aktiviert ist |
+| Warmwasser-Sperre | Zwei Zeitfenster und Wochentagszuordnung |
+| Thermische Desinfektion | Startzeit, Ja/Nein je Wochentag, Solltemperatur 60–85 °C |
+| Warmwasser-Zirkulation | Zwei Zeitfenster und Wochentagszuordnung; setzt die Option für Warmwasser-Zirkulation voraus |
+
+Bei normalen Zeitprogrammen stehen je Wochentag vier Einstellungen zur Verfügung: Nein, Ja, Zeitfenster 1 und Zeitfenster 2. Der WPM entscheidet, ob ein Zeitfenster aktiv ist, auch über Mitternacht. Nur lesbare Binärsensoren zeigen die vom WPM gemeldete Aktivität an. Die thermische Desinfektion hat nur einen Aktivitätssensor. Änderungen am WPM werden bei der nächsten Zeitprogrammabfrage in HA übernommen; Änderungen in HA werden an den WPM übertragen und durch Rücklesen geprüft.
+
+Der separate Zeitprogramm-Coordinator fragt alle 60 Sekunden ab und nutzt dieselbe Geräteverbindung und Sperre wie die Betriebsdaten. Auch das Lesen der Zeitprogramme schreibt das Auswahlregister 272, verändert jedoch keine Zeitprogrammeinstellungen. Nur bei exklusivem Modbus-Zugriff aktivieren. Lesen und Schreiben setzen Firmware L23.2 voraus. Ein veralteter Datenstand oder eine fehlgeschlagene Rückleseprüfung blockiert den Schreibzugriff bzw. weitere Änderungen bis zur erfolgreichen Aktualisierung. Unklare Schreibvorgänge am WPM kontrollieren. Es erfolgen keine blinden Wiederholungen oder automatischen Rücksetzungen.
+
+**Sicherheit bei Warmwasser:** Der dokumentierte Einstellbereich für die thermische Desinfektion von 60–85 °C ist keine allgemeine Temperaturempfehlung. Zulässige Temperaturen der Anlage und geeigneten Verbrühschutz beachten. Eine eingestellte Speichertemperatur allein weist keine wirksame thermische Desinfektion des gesamten Systems nach. Durch Aktivierung der Funktion werden keine vorhandenen Zeitprogramme automatisch verändert oder eingeschaltet.
 
 ## Installation über den Marketplace
 

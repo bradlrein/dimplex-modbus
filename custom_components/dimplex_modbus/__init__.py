@@ -7,6 +7,8 @@ from homeassistant.core import HomeAssistant
 
 from .api import DimplexDevice
 from .coordinator import DimplexCoordinator
+from .time_program_coordinator import TimeProgramCoordinator
+from .time_program_features import enabled_programs
 from .const import (
     CONF_DEVICE_ID,
     CONF_SMART_GRID,
@@ -22,6 +24,7 @@ PLATFORMS = [
     Platform.BINARY_SENSOR,
     Platform.NUMBER,
     Platform.SELECT,
+    Platform.TIME,
 ]
 
 async def async_setup_entry(
@@ -54,8 +57,15 @@ async def async_setup_entry(
         hass, entry, device
     )
 
+    coordinator.time_programs = None
     try:
         await coordinator.async_config_entry_first_refresh()
+
+        programs = enabled_programs(entry)
+        if programs:
+            coordinator.time_programs = TimeProgramCoordinator(hass, entry, device, programs)
+            # Schedule failures must not prevent ordinary operating entities loading.
+            await coordinator.time_programs.async_refresh()
 
         entry.runtime_data = coordinator
 
@@ -64,6 +74,8 @@ async def async_setup_entry(
         )
 
     except (Exception, asyncio.CancelledError):
+        if coordinator.time_programs is not None:
+            await coordinator.time_programs.async_shutdown()
         await coordinator.async_shutdown()
         await device.async_close()
         raise
@@ -83,6 +95,8 @@ async def async_unload_entry(
     if unloaded:
         coordinator = entry.runtime_data
 
+        if coordinator.time_programs is not None:
+            await coordinator.time_programs.async_shutdown()
         await coordinator.async_shutdown()
         await coordinator.device.async_close()
 

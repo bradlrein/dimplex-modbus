@@ -41,6 +41,433 @@
           "boost": "Grün - Anhebung",
           "reduced": "Rot - Absenkung"
         }
+      },
+      "time_program_hc1_setback_day_0": {
+        "name": "HK1 Absenkung – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_1": {
+        "name": "HK1 Absenkung – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_2": {
+        "name": "HK1 Absenkung – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_3": {
+        "name": "HK1 Absenkung – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_4": {
+        "name": "HK1 Absenkung – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_5": {
+        "name": "HK1 Absenkung – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_setback_day_6": {
+        "name": "HK1 Absenkung – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_0": {
+        "name": "HK1 Anhebung – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_1": {
+        "name": "HK1 Anhebung – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_2": {
+        "name": "HK1 Anhebung – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_3": {
+        "name": "HK1 Anhebung – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_4": {
+        "name": "HK1 Anhebung – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_5": {
+        "name": "HK1 Anhebung – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc1_boost_day_6": {
+        "name": "HK1 Anhebung – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_0": {
+        "name": "HK2 Absenkung – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_1": {
+        "name": "HK2 Absenkung – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_2": {
+        "name": "HK2 Absenkung – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_3": {
+        "name": "HK2 Absenkung – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_4": {
+        "name": "HK2 Absenkung – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_5": {
+        "name": "HK2 Absenkung – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_setback_day_6": {
+        "name": "HK2 Absenkung – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_0": {
+        "name": "HK2 Anhebung – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_1": {
+        "name": "HK2 Anhebung – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_2": {
+        "name": "HK2 Anhebung – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_3": {
+        "name": "HK2 Anhebung – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_4": {
+        "name": "HK2 Anhebung – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_5": {
+        "name": "HK2 Anhebung – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hc2_boost_day_6": {
+        "name": "HK2 Anhebung – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_0": {
+        "name": "Warmwasser-Sperre – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_1": {
+        "name": "Warmwasser-Sperre – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_2": {
+        "name": "Warmwasser-Sperre – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_3": {
+        "name": "Warmwasser-Sperre – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_4": {
+        "name": "Warmwasser-Sperre – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_5": {
+        "name": "Warmwasser-Sperre – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_hot_water_lock_day_6": {
+        "name": "Warmwasser-Sperre – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_thermal_disinfection_day_0": {
+        "name": "Thermische Desinfektion – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_1": {
+        "name": "Thermische Desinfektion – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_2": {
+        "name": "Thermische Desinfektion – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_3": {
+        "name": "Thermische Desinfektion – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_4": {
+        "name": "Thermische Desinfektion – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_5": {
+        "name": "Thermische Desinfektion – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_thermal_disinfection_day_6": {
+        "name": "Thermische Desinfektion – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein"
+        }
+      },
+      "time_program_circulation_day_0": {
+        "name": "Warmwasser-Zirkulation – Montag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_1": {
+        "name": "Warmwasser-Zirkulation – Dienstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_2": {
+        "name": "Warmwasser-Zirkulation – Mittwoch",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_3": {
+        "name": "Warmwasser-Zirkulation – Donnerstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_4": {
+        "name": "Warmwasser-Zirkulation – Freitag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_5": {
+        "name": "Warmwasser-Zirkulation – Samstag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
+      },
+      "time_program_circulation_day_6": {
+        "name": "Warmwasser-Zirkulation – Sonntag",
+        "state": {
+          "yes": "Ja",
+          "no": "Nein",
+          "window_1": "Zeitfenster 1",
+          "window_2": "Zeitfenster 2"
+        }
       }
     },
     "sensor": {
@@ -394,6 +821,45 @@
       },
       "pool_thermostat": {
         "name": "Schwimmbadthermostat"
+      },
+      "time_program_hc1_setback_active_1": {
+        "name": "HK1 Absenkung – Zeitfenster 1 aktiv"
+      },
+      "time_program_hc1_setback_active_2": {
+        "name": "HK1 Absenkung – Zeitfenster 2 aktiv"
+      },
+      "time_program_hc1_boost_active_1": {
+        "name": "HK1 Anhebung – Zeitfenster 1 aktiv"
+      },
+      "time_program_hc1_boost_active_2": {
+        "name": "HK1 Anhebung – Zeitfenster 2 aktiv"
+      },
+      "time_program_hc2_setback_active_1": {
+        "name": "HK2 Absenkung – Zeitfenster 1 aktiv"
+      },
+      "time_program_hc2_setback_active_2": {
+        "name": "HK2 Absenkung – Zeitfenster 2 aktiv"
+      },
+      "time_program_hc2_boost_active_1": {
+        "name": "HK2 Anhebung – Zeitfenster 1 aktiv"
+      },
+      "time_program_hc2_boost_active_2": {
+        "name": "HK2 Anhebung – Zeitfenster 2 aktiv"
+      },
+      "time_program_hot_water_lock_active_1": {
+        "name": "Warmwasser-Sperre – Zeitfenster 1 aktiv"
+      },
+      "time_program_hot_water_lock_active_2": {
+        "name": "Warmwasser-Sperre – Zeitfenster 2 aktiv"
+      },
+      "time_program_thermal_disinfection_active_1": {
+        "name": "Thermische Desinfektion – Aktiv"
+      },
+      "time_program_circulation_active_1": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 1 aktiv"
+      },
+      "time_program_circulation_active_2": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 2 aktiv"
       }
     },
     "number": {
@@ -414,6 +880,98 @@
       },
       "hc2_parallel_shift": {
         "name": "Heizkreis 2 Parallelverschiebung"
+      },
+      "time_program_hc1_setback_offset_kelvin": {
+        "name": "HK1 Absenkung – Wert"
+      },
+      "time_program_hc1_boost_offset_kelvin": {
+        "name": "HK1 Anhebung – Wert"
+      },
+      "time_program_hc2_setback_offset_kelvin": {
+        "name": "HK2 Absenkung – Wert"
+      },
+      "time_program_hc2_boost_offset_kelvin": {
+        "name": "HK2 Anhebung – Wert"
+      },
+      "time_program_thermal_disinfection_target_celsius": {
+        "name": "Thermische Desinfektion – Solltemperatur"
+      }
+    },
+    "time": {
+      "time_program_hc1_setback_start_1": {
+        "name": "HK1 Absenkung – Zeitfenster 1 Beginn"
+      },
+      "time_program_hc1_setback_end_1": {
+        "name": "HK1 Absenkung – Zeitfenster 1 Ende"
+      },
+      "time_program_hc1_setback_start_2": {
+        "name": "HK1 Absenkung – Zeitfenster 2 Beginn"
+      },
+      "time_program_hc1_setback_end_2": {
+        "name": "HK1 Absenkung – Zeitfenster 2 Ende"
+      },
+      "time_program_hc1_boost_start_1": {
+        "name": "HK1 Anhebung – Zeitfenster 1 Beginn"
+      },
+      "time_program_hc1_boost_end_1": {
+        "name": "HK1 Anhebung – Zeitfenster 1 Ende"
+      },
+      "time_program_hc1_boost_start_2": {
+        "name": "HK1 Anhebung – Zeitfenster 2 Beginn"
+      },
+      "time_program_hc1_boost_end_2": {
+        "name": "HK1 Anhebung – Zeitfenster 2 Ende"
+      },
+      "time_program_hc2_setback_start_1": {
+        "name": "HK2 Absenkung – Zeitfenster 1 Beginn"
+      },
+      "time_program_hc2_setback_end_1": {
+        "name": "HK2 Absenkung – Zeitfenster 1 Ende"
+      },
+      "time_program_hc2_setback_start_2": {
+        "name": "HK2 Absenkung – Zeitfenster 2 Beginn"
+      },
+      "time_program_hc2_setback_end_2": {
+        "name": "HK2 Absenkung – Zeitfenster 2 Ende"
+      },
+      "time_program_hc2_boost_start_1": {
+        "name": "HK2 Anhebung – Zeitfenster 1 Beginn"
+      },
+      "time_program_hc2_boost_end_1": {
+        "name": "HK2 Anhebung – Zeitfenster 1 Ende"
+      },
+      "time_program_hc2_boost_start_2": {
+        "name": "HK2 Anhebung – Zeitfenster 2 Beginn"
+      },
+      "time_program_hc2_boost_end_2": {
+        "name": "HK2 Anhebung – Zeitfenster 2 Ende"
+      },
+      "time_program_hot_water_lock_start_1": {
+        "name": "Warmwasser-Sperre – Zeitfenster 1 Beginn"
+      },
+      "time_program_hot_water_lock_end_1": {
+        "name": "Warmwasser-Sperre – Zeitfenster 1 Ende"
+      },
+      "time_program_hot_water_lock_start_2": {
+        "name": "Warmwasser-Sperre – Zeitfenster 2 Beginn"
+      },
+      "time_program_hot_water_lock_end_2": {
+        "name": "Warmwasser-Sperre – Zeitfenster 2 Ende"
+      },
+      "time_program_thermal_disinfection_start_1": {
+        "name": "Thermische Desinfektion – Startzeit"
+      },
+      "time_program_circulation_start_1": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 1 Beginn"
+      },
+      "time_program_circulation_end_1": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 1 Ende"
+      },
+      "time_program_circulation_start_2": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 2 Beginn"
+      },
+      "time_program_circulation_end_2": {
+        "name": "Warmwasser-Zirkulation – Zeitfenster 2 Ende"
       }
     }
   },
@@ -431,7 +989,9 @@
           "has_hot_water": "Warmwasserbereitung vorhanden",
           "has_pool": "Schwimmbadbereitung vorhanden",
           "has_auxiliary_heater": "Zweiter Wärmeerzeuger vorhanden",
-          "has_flange_heater": "Warmwasser-Flanschheizung vorhanden"
+          "has_flange_heater": "Warmwasser-Flanschheizung vorhanden",
+          "time_programs_enabled": "Native Zeitprogramme",
+          "has_circulation": "Warmwasser-Zirkulation vorhanden"
         },
         "data_description": {
           "smart_grid_enabled": "Nur aktivieren, wenn die Flexeingänge ID1 und ID2 am Wärmepumpenmanager für Smart Grid konfiguriert sind.",
@@ -442,7 +1002,9 @@
           "has_hot_water": "Entitäten für die Warmwasserbereitung bereitstellen.",
           "has_pool": "Entitäten für die Schwimmbadbereitung bereitstellen.",
           "has_auxiliary_heater": "Entitäten für den zweiten Wärmeerzeuger bereitstellen.",
-          "has_flange_heater": "Entitäten für die elektrische Warmwasser-Flanschheizung bereitstellen."
+          "has_flange_heater": "Entitäten für die elektrische Warmwasser-Flanschheizung bereitstellen.",
+          "time_programs_enabled": "Nur bei exklusivem Modbus-Zugriff aktivieren. Abfragen ändern die Programmauswahl; Einstellungen werden nur auf Anforderung geändert.",
+          "has_circulation": "Zirkulationszeitprogramm bei aktivierten Warmwasser- und Zeitprogrammoptionen bereitstellen."
         }
       }
     },

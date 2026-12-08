@@ -32,8 +32,13 @@ CONF_HAS_POOL = "has_pool"
 CONF_HAS_AUXILIARY_HEATER = "has_auxiliary_heater"
 CONF_HAS_FLANGE_HEATER = "has_flange_heater"
 
+CONF_TIME_PROGRAMS = "time_programs_enabled"
+CONF_HAS_CIRCULATION = "has_circulation"
+
 # Keep existing installations compatible
 INSTALLATION_OPTIONS = {
+    CONF_TIME_PROGRAMS: False,
+    CONF_HAS_CIRCULATION: False,
     CONF_HAS_HC2: True,
     CONF_HAS_HOT_WATER: True,
     CONF_HAS_POOL: True,

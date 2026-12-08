@@ -32,7 +32,7 @@ async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: ConfigE
             settings[key] = value
     data = coordinator.data or {}
     return {
-        "integration_version": "1.0.1",
+        "integration_version": "1.1.0",
         "firmware_version": coordinator.device.firmware_version,
         "settings": settings,
         "communication": stats,

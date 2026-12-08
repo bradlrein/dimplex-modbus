@@ -4,6 +4,7 @@ from homeassistant.exceptions import ServiceValidationError
 
 from .api import OperatingMode, SmartGridMode
 from .entity import DimplexEntity
+from .time_program_entities import schedule_selects
 
 
 PARALLEL_UPDATES = 1
@@ -49,6 +50,7 @@ async def async_setup_entry(
             )
         )
 
+    entities.extend(schedule_selects(entry))
     async_add_entities(entities)
 
 

@@ -12,6 +12,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
 from .features import entity_enabled
+from .time_program_entities import schedule_binary_sensors
 
 # --------------------------------------------------
 # Binary sensor description helper
@@ -151,6 +152,7 @@ async def async_setup_entry(
         for description in descriptions
         if entity_enabled(entry, description.key)
     )
+    async_add_entities(schedule_binary_sensors(entry))
 
 
 # --------------------------------------------------

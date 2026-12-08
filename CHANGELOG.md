@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0
+- Added optional native WPM time programs for heating circuit 1 and 2 setback/boost, hot water lock, thermal disinfection and circulation.
+- Added native time, weekday select and number controls, including the documented 60–85 °C disinfection target range.
+- Added read-only active-window binary sensors based on WPM coils 125 and 126.
+- Added a separate 60-second schedule coordinator sharing the existing device lock.
+- Added firmware, selector, stale snapshot and readback checks for schedule access; no automatic write retries.
+- Added English and German translations and installation options; schedules are opt-in.
+- Expanded offline regression tests to 50.
+- Existing operating entities and register mappings retained.
+
 ## 1.0.1
 - Added direct Marketplace installation link.
 - Prepared release for public catalog inclusion.

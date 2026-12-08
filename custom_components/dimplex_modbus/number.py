@@ -11,6 +11,7 @@ from homeassistant.exceptions import ServiceValidationError
 from .api.converters import hot_water_bounds
 from .entity import DimplexEntity
 from .features import entity_enabled
+from .time_program_entities import schedule_numbers
 
 
 PARALLEL_UPDATES = 1
@@ -53,11 +54,13 @@ async def async_setup_entry(
 
     coordinator = entry.runtime_data
 
-    async_add_entities(
+    entities = [
         DimplexNumber(coordinator, entry, *definition)
         for definition in NUMBERS
         if entity_enabled(entry, definition[0])
-    )
+    ]
+    entities.extend(schedule_numbers(entry))
+    async_add_entities(entities)
 
 
 class DimplexNumber(DimplexEntity, NumberEntity):

@@ -41,6 +41,433 @@
           "boost": "Boost",
           "reduced": "Reduced"
         }
+      },
+      "time_program_hc1_setback_day_0": {
+        "name": "Heating circuit 1 setback – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_1": {
+        "name": "Heating circuit 1 setback – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_2": {
+        "name": "Heating circuit 1 setback – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_3": {
+        "name": "Heating circuit 1 setback – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_4": {
+        "name": "Heating circuit 1 setback – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_5": {
+        "name": "Heating circuit 1 setback – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_setback_day_6": {
+        "name": "Heating circuit 1 setback – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_0": {
+        "name": "Heating circuit 1 boost – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_1": {
+        "name": "Heating circuit 1 boost – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_2": {
+        "name": "Heating circuit 1 boost – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_3": {
+        "name": "Heating circuit 1 boost – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_4": {
+        "name": "Heating circuit 1 boost – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_5": {
+        "name": "Heating circuit 1 boost – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc1_boost_day_6": {
+        "name": "Heating circuit 1 boost – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_0": {
+        "name": "Heating circuit 2 setback – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_1": {
+        "name": "Heating circuit 2 setback – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_2": {
+        "name": "Heating circuit 2 setback – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_3": {
+        "name": "Heating circuit 2 setback – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_4": {
+        "name": "Heating circuit 2 setback – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_5": {
+        "name": "Heating circuit 2 setback – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_setback_day_6": {
+        "name": "Heating circuit 2 setback – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_0": {
+        "name": "Heating circuit 2 boost – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_1": {
+        "name": "Heating circuit 2 boost – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_2": {
+        "name": "Heating circuit 2 boost – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_3": {
+        "name": "Heating circuit 2 boost – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_4": {
+        "name": "Heating circuit 2 boost – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_5": {
+        "name": "Heating circuit 2 boost – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hc2_boost_day_6": {
+        "name": "Heating circuit 2 boost – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_0": {
+        "name": "Hot water lock – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_1": {
+        "name": "Hot water lock – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_2": {
+        "name": "Hot water lock – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_3": {
+        "name": "Hot water lock – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_4": {
+        "name": "Hot water lock – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_5": {
+        "name": "Hot water lock – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_hot_water_lock_day_6": {
+        "name": "Hot water lock – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_thermal_disinfection_day_0": {
+        "name": "Thermal disinfection – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_1": {
+        "name": "Thermal disinfection – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_2": {
+        "name": "Thermal disinfection – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_3": {
+        "name": "Thermal disinfection – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_4": {
+        "name": "Thermal disinfection – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_5": {
+        "name": "Thermal disinfection – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_thermal_disinfection_day_6": {
+        "name": "Thermal disinfection – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No"
+        }
+      },
+      "time_program_circulation_day_0": {
+        "name": "Hot water circulation – Monday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_1": {
+        "name": "Hot water circulation – Tuesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_2": {
+        "name": "Hot water circulation – Wednesday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_3": {
+        "name": "Hot water circulation – Thursday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_4": {
+        "name": "Hot water circulation – Friday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_5": {
+        "name": "Hot water circulation – Saturday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
+      },
+      "time_program_circulation_day_6": {
+        "name": "Hot water circulation – Sunday",
+        "state": {
+          "yes": "Yes",
+          "no": "No",
+          "window_1": "Window 1",
+          "window_2": "Window 2"
+        }
       }
     },
     "sensor": {
@@ -394,6 +821,45 @@
       },
       "pool_thermostat": {
         "name": "Pool thermostat"
+      },
+      "time_program_hc1_setback_active_1": {
+        "name": "Heating circuit 1 setback – Window 1 active"
+      },
+      "time_program_hc1_setback_active_2": {
+        "name": "Heating circuit 1 setback – Window 2 active"
+      },
+      "time_program_hc1_boost_active_1": {
+        "name": "Heating circuit 1 boost – Window 1 active"
+      },
+      "time_program_hc1_boost_active_2": {
+        "name": "Heating circuit 1 boost – Window 2 active"
+      },
+      "time_program_hc2_setback_active_1": {
+        "name": "Heating circuit 2 setback – Window 1 active"
+      },
+      "time_program_hc2_setback_active_2": {
+        "name": "Heating circuit 2 setback – Window 2 active"
+      },
+      "time_program_hc2_boost_active_1": {
+        "name": "Heating circuit 2 boost – Window 1 active"
+      },
+      "time_program_hc2_boost_active_2": {
+        "name": "Heating circuit 2 boost – Window 2 active"
+      },
+      "time_program_hot_water_lock_active_1": {
+        "name": "Hot water lock – Window 1 active"
+      },
+      "time_program_hot_water_lock_active_2": {
+        "name": "Hot water lock – Window 2 active"
+      },
+      "time_program_thermal_disinfection_active_1": {
+        "name": "Thermal disinfection – Active"
+      },
+      "time_program_circulation_active_1": {
+        "name": "Hot water circulation – Window 1 active"
+      },
+      "time_program_circulation_active_2": {
+        "name": "Hot water circulation – Window 2 active"
       }
     },
     "number": {
@@ -414,6 +880,98 @@
       },
       "hc2_parallel_shift": {
         "name": "Heating circuit 2 parallel shift"
+      },
+      "time_program_hc1_setback_offset_kelvin": {
+        "name": "Heating circuit 1 setback – Offset"
+      },
+      "time_program_hc1_boost_offset_kelvin": {
+        "name": "Heating circuit 1 boost – Offset"
+      },
+      "time_program_hc2_setback_offset_kelvin": {
+        "name": "Heating circuit 2 setback – Offset"
+      },
+      "time_program_hc2_boost_offset_kelvin": {
+        "name": "Heating circuit 2 boost – Offset"
+      },
+      "time_program_thermal_disinfection_target_celsius": {
+        "name": "Thermal disinfection – Target temperature"
+      }
+    },
+    "time": {
+      "time_program_hc1_setback_start_1": {
+        "name": "Heating circuit 1 setback – Window 1 start"
+      },
+      "time_program_hc1_setback_end_1": {
+        "name": "Heating circuit 1 setback – Window 1 end"
+      },
+      "time_program_hc1_setback_start_2": {
+        "name": "Heating circuit 1 setback – Window 2 start"
+      },
+      "time_program_hc1_setback_end_2": {
+        "name": "Heating circuit 1 setback – Window 2 end"
+      },
+      "time_program_hc1_boost_start_1": {
+        "name": "Heating circuit 1 boost – Window 1 start"
+      },
+      "time_program_hc1_boost_end_1": {
+        "name": "Heating circuit 1 boost – Window 1 end"
+      },
+      "time_program_hc1_boost_start_2": {
+        "name": "Heating circuit 1 boost – Window 2 start"
+      },
+      "time_program_hc1_boost_end_2": {
+        "name": "Heating circuit 1 boost – Window 2 end"
+      },
+      "time_program_hc2_setback_start_1": {
+        "name": "Heating circuit 2 setback – Window 1 start"
+      },
+      "time_program_hc2_setback_end_1": {
+        "name": "Heating circuit 2 setback – Window 1 end"
+      },
+      "time_program_hc2_setback_start_2": {
+        "name": "Heating circuit 2 setback – Window 2 start"
+      },
+      "time_program_hc2_setback_end_2": {
+        "name": "Heating circuit 2 setback – Window 2 end"
+      },
+      "time_program_hc2_boost_start_1": {
+        "name": "Heating circuit 2 boost – Window 1 start"
+      },
+      "time_program_hc2_boost_end_1": {
+        "name": "Heating circuit 2 boost – Window 1 end"
+      },
+      "time_program_hc2_boost_start_2": {
+        "name": "Heating circuit 2 boost – Window 2 start"
+      },
+      "time_program_hc2_boost_end_2": {
+        "name": "Heating circuit 2 boost – Window 2 end"
+      },
+      "time_program_hot_water_lock_start_1": {
+        "name": "Hot water lock – Window 1 start"
+      },
+      "time_program_hot_water_lock_end_1": {
+        "name": "Hot water lock – Window 1 end"
+      },
+      "time_program_hot_water_lock_start_2": {
+        "name": "Hot water lock – Window 2 start"
+      },
+      "time_program_hot_water_lock_end_2": {
+        "name": "Hot water lock – Window 2 end"
+      },
+      "time_program_thermal_disinfection_start_1": {
+        "name": "Thermal disinfection – Start time"
+      },
+      "time_program_circulation_start_1": {
+        "name": "Hot water circulation – Window 1 start"
+      },
+      "time_program_circulation_end_1": {
+        "name": "Hot water circulation – Window 1 end"
+      },
+      "time_program_circulation_start_2": {
+        "name": "Hot water circulation – Window 2 start"
+      },
+      "time_program_circulation_end_2": {
+        "name": "Hot water circulation – Window 2 end"
       }
     }
   },
@@ -431,7 +989,9 @@
           "has_hot_water": "Domestic hot water installed",
           "has_pool": "Swimming pool heating installed",
           "has_auxiliary_heater": "Auxiliary heater installed",
-          "has_flange_heater": "Hot water immersion heater installed"
+          "has_flange_heater": "Hot water immersion heater installed",
+          "time_programs_enabled": "Native time programs",
+          "has_circulation": "Hot water circulation installed"
         },
         "data_description": {
           "smart_grid_enabled": "Enable only if inputs ID1 and ID2 are configured for Smart Grid on the heat pump controller.",
@@ -442,7 +1002,9 @@
           "has_hot_water": "Provide domestic hot water entities.",
           "has_pool": "Provide swimming pool heating entities.",
           "has_auxiliary_heater": "Provide auxiliary heater entities.",
-          "has_flange_heater": "Provide electric hot water immersion heater entities."
+          "has_flange_heater": "Provide electric hot water immersion heater entities.",
+          "time_programs_enabled": "Enable only with exclusive Modbus access. Reads change the program selector; settings are edited only on request.",
+          "has_circulation": "Include the circulation schedule when hot water and native time programs are enabled."
         }
       }
     },

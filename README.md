@@ -4,7 +4,7 @@
 
 [![Open in Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=bradlrein&repository=dimplex-modbus&category=integration)
 
-Independent local Home Assistant integration for Dimplex heat pumps with a Modbus interface. Version 1.0.1. [Deutsch](README.de.md).
+Independent local Home Assistant integration for Dimplex heat pumps with a Modbus interface. Version 1.1.0. [Deutsch](README.de.md).
 
 ## Compatibility
 
@@ -21,6 +21,24 @@ The gateway must translate Modbus TCP to Modbus RTU (not a raw serial tunnel). C
 - German and English translations, communication statistics and downloadable diagnostics.
 
 Some write operations remain experimental. The supported firmware is checked at setup and again before each write. Smart Grid electric boost is intentionally blocked. The heating circuit 2 offset is writable only while circuit 2 is selected by the controller; the integration does not change the selector automatically. The installation options select which entities are exposed; they do not configure the actual heat pump or suppress all register reads.
+
+## Native time programs (since 1.1.0)
+
+Enable **Native time programs** in the integration options to expose the schedules stored in the WPM. The feature is disabled by default, including for existing installations. The schedules run on the heat pump even when Home Assistant is stopped.
+
+| Program | Available controls |
+| --- | --- |
+| Heating circuit 1 setback and boost | Two time windows, weekday selection, 0–19 K magnitude |
+| Heating circuit 2 setback and boost | Same controls, when circuit 2 is enabled |
+| Hot water lock | Two time windows and weekday selection |
+| Thermal disinfection | Start time, yes/no per weekday, target 60–85 °C |
+| Hot water circulation | Two time windows and weekday selection; requires the hot water circulation option |
+
+Normal schedules provide four weekday choices (No, Yes, Window 1, Window 2). The controller determines whether a window is active, including at midnight. Read-only binary sensors display the active windows reported by the WPM. Disinfection has a single activity sensor. Changes at the WPM are reflected in Home Assistant after the next schedule refresh; changes in HA are written to the WPM and verified by reading back the settings.
+
+The schedule coordinator refreshes every 60 seconds and shares the existing device connection and lock. Schedule reads write the Modbus selector (register 272) but do not edit the schedule settings. Do not enable the feature if another Modbus client accesses the same controller. Reads and writes require firmware L23.2. A stale snapshot or failed verification blocks the edit or further edits until a successful refresh; verify uncertain writes on the controller. No blind write retries or rollback are performed.
+
+**Hot water safety:** The disinfection target range of 60–85 °C follows the documented controller range; it is not a recommended operating range for every installation. Observe the equipment's permitted temperatures and ensure suitable scald protection. A storage temperature setting alone does not establish effective thermal disinfection of the complete system. Enabling this feature does not automatically change or activate existing schedules.
 
 ## Important operational limits
 
